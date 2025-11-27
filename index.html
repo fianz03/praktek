@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeCofee - Kopi Artisan</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark coffee-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="bi bi-cup-hot"></i> FeCofee
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about-us">Tentang</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1><i class="bi bi-cup-hot"></i> Kopi Artisan</h1>
+            <p>Racikan biji kopi specialty untuk pecinta espresso, latte, dan americano</p>
+        </div>
+    </section>
+
+    <!-- Highlight Slider -->
+    <section class="highlight-slider">
+        <div class="container">
+            <div id="coffeeCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row align-items-center slider-card">
+                            <div class="col-md-6">
+                                <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=900&h=600&fit=crop"
+                                    class="d-block w-100 rounded-4 slider-img" alt="Americano Signature" loading="lazy">
+                            </div>
+                            <div class="col-md-6 slider-text">
+                                <h3>Americano Signature</h3>
+                                <p>Espresso double shot dengan air panas, cocok buat kamu yang suka rasa kopi bold dan
+                                    bersih.</p>
+                                <span class="badge slider-badge">Best Seller</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row align-items-center slider-card">
+                            <div class="col-md-6 order-md-2">
+                                <img src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?w=900&h=600&fit=crop"
+                                    class="d-block w-100 rounded-4 slider-img" alt="Caramel Latte" loading="lazy">
+                            </div>
+                            <div class="col-md-6 order-md-1 slider-text">
+                                <h3>Caramel Latte</h3>
+                                <p>Perpaduan espresso, susu creamy, dan saus caramel rumahan yang manisnya pas.</p>
+                                <span class="badge slider-badge-alt">Comfort Drink</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row align-items-center slider-card">
+                            <div class="col-md-6">
+                                <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=900&h=600&fit=crop"
+                                    class="d-block w-100 rounded-4 slider-img" alt="Cold Brew Citrus" loading="lazy">
+                            </div>
+                            <div class="col-md-6 slider-text">
+                                <h3>Cold Brew Citrus</h3>
+                                <p>Ekstraksi dingin 18 jam dengan sentuhan citrus yang bikin seger, cocok buat siang
+                                    hari.</p>
+                                <span class="badge slider-badge">Seasonal Favorite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#coffeeCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#coffeeCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="container mb-5">
+        <h2 class="section-title">Menu Kopi Kami</h2>
+        <div class="row" id="productList">
+            <!-- Products will be generated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Product Detail Section (Hidden by default) -->
+    <section id="productDetail" class="container mb-5" style="display: none;">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <button class="btn btn-secondary mb-3" onclick="showProductList()">
+                    <i class="bi bi-arrow-left"></i> Kembali ke Daftar Produk
+                </button>
+                <div class="product-detail-card" id="productDetailContent">
+                    <!-- Product detail will be generated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about-us" class="info-section alt">
+        <div class="container">
+            <h2 class="info-title"><i class="bi bi-people"></i>  Tentang Kami</h2>
+            <p>Berikut adalah informasi tentang penjual dan konsep usaha FeCofee.</p>
+            <div class="row gy-3">
+                <div class="col-md-4">
+                    <h6>Informasi tentang penjual</h6>
+                    <p>FeCofee dijalankan oleh peracik kopi rumahan yang berpengalaman meracik berbagai varian espresso
+                        dan kopi tradisional. Berawal dari hobi, kini berkembang menjadi usaha kecil yang melayani
+                        pesanan harian.</p>
+                </div>
+                <div class="col-md-4">
+                    <h6>Deskripsi</h6>
+                    <p>FeCofee menyediakan berbagai menu kopi yang disajikan dengan kualitas terbaik dan rasa yang
+                        konsisten. Baik untuk pelanggan yang ingin menikmati kopi secara personal, bertemu rekan atau
+                        sahabat, maupun mereka yang sekadar ingin merasakan pengalaman ngopi kalcer yang kekinian.
+                        Dengan suasana yang sederhana namun nyaman, FeCofee berusaha menjadi tempat yang membuat setiap
+                        kunjungan terasa berkesan.</p>
+                </div>
+                <div class="col-md-4">
+                    <h6>Alamat</h6>
+                    <p>Jl. Gajah Mada No. 1, Kota Jember, Indonesia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="info-section contact-section">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-md-6">
+                    <h2 class="info-title"><i class="bi bi-chat-dots"></i> Hubungi Kami</h2>
+                    <p>Punya saran? Kirim pesanmu
+                        lewat form di samping.</p>
+                    <ul class="info-list">
+                        <li><strong>Kolaborasi brand kopi</strong> </li>
+                        <li><strong>Pertanyaan seputar kami</strong> dan penyesuaian kami.</li>
+                        <li><strong>Feedback pelanggan</strong> supaya kami lebih baik.</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <form class="contact-card">
+                        <div class="mb-3">
+                            <label for="contactName" class="form-label">Nama</label>
+                            <input type="text" class="form-control" id="contactName" placeholder="Nama lengkap kamu">
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="contactEmail"
+                                placeholder="emailkamu@example.com">
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactMessage" class="form-label">Pesan</label>
+                            <textarea class="form-control" id="contactMessage" rows="4"
+                                placeholder="Ceritakan kebutuhan atau pertanyaanmu di sini"></textarea>
+                        </div>
+                        <button type="button" class="btn btn-primary w-100"
+                            onclick="alert('Pesan Terkirim Terimakasih');">
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Icon -->
+    <div class="cart-icon" onclick="toggleCart()">
+        <i class="bi bi-cart3"></i>
+        <span class="badge-cart" id="cartBadge">0</span>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartSidebar">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title"><i class="bi bi-cart3"></i> Keranjang Belanja</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="cartItems">
+                <p class="text-center text-muted">Keranjang masih kosong</p>
+            </div>
+            <div class="cart-total" id="cartTotal">
+                Total: Rp 0
+            </div>
+            <button class="btn-checkout" onclick="checkoutViaWhatsApp()">Checkout via WhatsApp</button>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="coffee-footer">
+        <div class="container">
+            <div class="row gy-4 align-items-center">
+                <div class="col-md-6">
+                    <h5><i class="bi bi-cup-hot"></i> FeCofee</h5>
+                    <p>Kopi artisan yang diseduh dengan biji pilihan dan proses yang konsisten, buat nemenin fokus dan
+                        santaimu.</p>
+                    <small class="text-muted">Setiap cangkir disajikan dengan rasa dan cerita.</small>
+                </div>
+                <div class="col-md-3">
+                    <h6>Jam Buka</h6>
+                    <ul class="list-unstyled footer-list">
+                        <li>Senin - Jumat: 08.00 - 22.00</li>
+                        <li>Sabtu - Minggu: 09.00 - 23.00</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6>Ikuti Kami</h6>
+                    <div class="footer-social">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                        <a href="#"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <small>© <span id="footerYear"></span> FeCofee</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
